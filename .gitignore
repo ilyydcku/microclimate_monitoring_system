@@ -41,3 +41,8 @@ data-key.hex
 *.jsonl.[1-3]
 pr10_results*/
 pr10_run*/
+
+# Локальные результаты ПР11
+pr11_results*/
+pr11_reference*/
+pr11_variant*/
