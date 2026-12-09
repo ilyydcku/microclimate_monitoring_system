@@ -35,3 +35,9 @@ Thumbs.db
 *.pem
 *.key
 data-key.hex
+
+# Локальные журналы и результаты ПР10
+*.jsonl
+*.jsonl.[1-3]
+pr10_results*/
+pr10_run*/
